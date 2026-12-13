@@ -1,0 +1,11 @@
+[jira]
+max_issues = 0 # 0 = all tasks; or set 100 / 500
+base_url = "https://shilonosovga.atlassian.net"
+api = "auto"
+project = "VIRT"
+closed_status_names = ["Закрыта", "Done", "Closed", "Resolved"]
+severity_field = "priority"
+utc_offset_hours = 3
+timeout_seconds = 60
+retries = 3
+page_size = 100

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/*
+!dist/jira-lab4-analytics-windows.zip
+release/
+output*/
+*.log
+.env
+config.local.toml
